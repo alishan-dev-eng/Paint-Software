@@ -1,0 +1,16 @@
+C:\Users\Pro-Tech\Downloads\Final_Semester_project_Rotation_Handle\hci_work\bin\Debug\net8.0-windows\Final_Semester_project.exe
+C:\Users\Pro-Tech\Downloads\Final_Semester_project_Rotation_Handle\hci_work\bin\Debug\net8.0-windows\Final_Semester_project.deps.json
+C:\Users\Pro-Tech\Downloads\Final_Semester_project_Rotation_Handle\hci_work\bin\Debug\net8.0-windows\Final_Semester_project.runtimeconfig.json
+C:\Users\Pro-Tech\Downloads\Final_Semester_project_Rotation_Handle\hci_work\bin\Debug\net8.0-windows\Final_Semester_project.runtimeconfig.dev.json
+C:\Users\Pro-Tech\Downloads\Final_Semester_project_Rotation_Handle\hci_work\bin\Debug\net8.0-windows\Final_Semester_project.dll
+C:\Users\Pro-Tech\Downloads\Final_Semester_project_Rotation_Handle\hci_work\bin\Debug\net8.0-windows\Final_Semester_project.pdb
+C:\Users\Pro-Tech\Downloads\Final_Semester_project_Rotation_Handle\hci_work\obj\Debug\net8.0-windows\Final_Semester_project.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pro-Tech\Downloads\Final_Semester_project_Rotation_Handle\hci_work\obj\Debug\net8.0-windows\Final_Semester_project.AssemblyInfoInputs.cache
+C:\Users\Pro-Tech\Downloads\Final_Semester_project_Rotation_Handle\hci_work\obj\Debug\net8.0-windows\Final_Semester_project.AssemblyInfo.cs
+C:\Users\Pro-Tech\Downloads\Final_Semester_project_Rotation_Handle\hci_work\obj\Debug\net8.0-windows\Final_Semester_project.csproj.CoreCompileInputs.cache
+C:\Users\Pro-Tech\Downloads\Final_Semester_project_Rotation_Handle\hci_work\obj\Debug\net8.0-windows\Final_Semester_project.dll
+C:\Users\Pro-Tech\Downloads\Final_Semester_project_Rotation_Handle\hci_work\obj\Debug\net8.0-windows\refint\Final_Semester_project.dll
+C:\Users\Pro-Tech\Downloads\Final_Semester_project_Rotation_Handle\hci_work\obj\Debug\net8.0-windows\Final_Semester_project.pdb
+C:\Users\Pro-Tech\Downloads\Final_Semester_project_Rotation_Handle\hci_work\obj\Debug\net8.0-windows\Final_Semester_project.genruntimeconfig.cache
+C:\Users\Pro-Tech\Downloads\Final_Semester_project_Rotation_Handle\hci_work\obj\Debug\net8.0-windows\ref\Final_Semester_project.dll
+C:\Users\Pro-Tech\Downloads\Final_Semester_project_Rotation_Handle\hci_work\obj\Debug\net8.0-windows\Final_Se.4E54E060.Up2Date

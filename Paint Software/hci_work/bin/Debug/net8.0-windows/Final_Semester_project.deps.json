@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Final_Semester_project/1.0.0": {
+        "runtime": {
+          "Final_Semester_project.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Final_Semester_project/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
